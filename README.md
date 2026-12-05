@@ -414,6 +414,8 @@ Elastic Net](https://web.stanford.edu/~hastie/Papers/elasticnet.pdf)
 
 ## Deep Learning
 
+- [neuralab - An Interactive Platform Learning Neural Networks and Deep Learning Through Hands-On Experimentation](https://github.com/papanya02/neuralab)
+
 - [fast.ai - Practical Deep Learning For Coders](http://course.fast.ai/)
 
 - [fast.ai - Cutting Edge Deep Learning For Coders](http://course.fast.ai/part2.html)
